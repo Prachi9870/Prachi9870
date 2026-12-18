@@ -1,73 +1,71 @@
-Hi, I'm Prachi Lawand 👋
 
-AI/ML Engineer · Computer Vision · Generative AI · Privacy-Preserving AI
+# Prachi Lawand
 
-Building practical, production-minded AI systems with Python.
+### AI/ML Intern | Python | Computer Vision | Generative AI
 
-LinkedIn · Portfolio · GitHub
+I am an Information Technology graduate currently working as an AI/ML Intern at Reliance Jio. My work and interests include machine learning, computer vision, OCR, privacy-preserving AI and the integration of Large Language Models into practical applications.
 
-👩‍💻 About Me
+[LinkedIn](https://www.linkedin.com/in/prachi-lawand-620290289) · [Portfolio](https://prachi-portfolio-pi-jet.vercel.app) · [GitHub](https://github.com/Prachi9870)
 
-I'm an Information Technology graduate and AI/ML Intern at Reliance Jio, where I work on privacy-focused image and document processing. I enjoy turning ML ideas into reliable applications, from computer vision and OCR pipelines to LLM-powered tools served through clean REST APIs.
+---
 
-🔭 Currently building: privacy-preserving AI pipelines for images and documents
-🏆 Best Project Award and a research paper in JAAFR (2026) for diabetic retinopathy detection
-🌱 Exploring: local LLMs (Ollama, Gemma), recommendation systems and responsible AI
-🤝 Open to: AI/ML collaborations, internships and full-time roles
-🚀 Featured Projects
-🛡️ PrivacyShield AI
+## About Me
 
-Privacy-preserving image and document processing
+- Currently working on privacy-focused image and document processing solutions.
+- Interested in Machine Learning, Deep Learning, Computer Vision and OCR.
+- Exploring LLM integration and local model deployment using Ollama and Gemma.
+- Building Python-based applications and REST APIs.
+- Interested in developing practical and responsible AI solutions.
 
-An AI pipeline that detects and masks sensitive information (PII) in images and documents before the data reaches a language model, so LLMs can be used without exposing private data.
+## Technical Skills
 
-Tech: Python · FastAPI · OCR · Computer Vision · PII Detection
+| Category | Technologies |
+|:--|:--|
+| Programming | Python, SQL, JavaScript |
+| Data Processing | Pandas, NumPy, Matplotlib |
+| Machine Learning | Scikit-learn, TensorFlow, PyTorch |
+| Computer Vision | OpenCV, CNN, OCR |
+| Generative AI | LLMs, Ollama, Gemma |
+| Backend Development | FastAPI, REST APIs |
+| Databases | MySQL, MongoDB |
+| Tools & Cloud | Git, GitHub, VS Code, AWS |
 
-👁️ Diabetic Retinopathy Detection
+## Featured Projects
 
-Deep learning for medical image classification
+### 01. PrivacyShield AI
+**Privacy-Preserving Image and Document Processing**
 
-A CNN-based model that classifies retinal images for diabetic retinopathy, with a Streamlit interface. 🏆 Best Project Award · 📄 Published in JAAFR (2026)
+An AI-based pipeline focused on identifying and masking personally identifiable information (PII) in images and documents before the data is processed by language models.
 
-Tech: Python · CNN · Deep Learning · Image Processing · Streamlit
+**Technologies:** Python · FastAPI · OCR · Computer Vision · PII Detection
 
-🍳 AI Chef
+### 02. Diabetic Retinopathy Detection
+**Deep Learning | Medical Image Classification**
 
-Generative AI recipe recommendation
+A CNN-based deep learning project for classifying retinal images to detect diabetic retinopathy, supported by a Streamlit application.
 
-A recipe recommendation system that combines recommendation techniques with locally run LLMs to generate relevant, personalised recipe suggestions.
+**Recognition:** Best Project Award · Research paper published in JAAFR (2026).
 
-Tech: Python · FastAPI · Ollama · Gemma · Recommendation Systems
+**Technologies:** Python · CNN · Deep Learning · Image Processing · Streamlit
 
-🧰 Tech Stack
-Area	Technologies
-Languages	Python, SQL, JavaScript
-Machine Learning	Scikit-learn, TensorFlow, PyTorch, Pandas, NumPy
-Computer Vision	OpenCV, CNN, OCR
-Generative AI	LLMs, Ollama, Gemma
-Backend	FastAPI, REST APIs
-Databases	MySQL, MongoDB
-Cloud & Tools	AWS, Git, GitHub, VS Code
-🏅 Research & Recognition
-🏆 Best Project Award: Diabetic Retinopathy Detection
-📄 Research paper published in JAAFR (2026)
-📫 Let's Connect
-LinkedIn: prachi-lawand
-Portfolio: prachi-portfolio-pi-jet.vercel.app
+### 03. AI Chef
+**Generative AI | Recipe Recommendation**
 
-Focused on building practical AI applications through continuous learning, experimentation and solid engineering.
+An AI-powered recipe recommendation system combining recommendation techniques with locally deployed Large Language Models to generate relevant recipe suggestions.
 
-<!--
-**Prachi9870/Prachi9870** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technologies:** Python · FastAPI · Ollama · Gemma · Recommendation Systems
 
-Here are some ideas to get you started:
+## Research & Recognition
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Best Project Award for Diabetic Retinopathy Detection.
+- Research paper published in JAAFR (2026).
+
+## Connect With Me
+
+- LinkedIn: [Prachi Lawand](https://www.linkedin.com/in/prachi-lawand-620290289)
+- Portfolio: [Personal Portfolio](https://prachi-portfolio-pi-jet.vercel.app)
+- GitHub: [Prachi9870](https://github.com/Prachi9870)
+
+---
+
+*Continuously learning, experimenting and building practical solutions in Artificial Intelligence and Generative AI.*
